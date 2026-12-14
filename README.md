@@ -6,7 +6,7 @@ A procedural 3D spider lily rendered with **JavaScript and WebGL**. The flower i
 
 The live preview can be hosted with GitHub Pages after enabling it in the repository settings.
 
-**Live preview:** [Open the project](https://hadipashaw.github.io/soyder-lily/)
+**Live preview:** [Open the project](https://hadipashaw.github.io/spyder-lily/)
 
 ## Screenshots
 
@@ -54,8 +54,7 @@ Add additional screenshots at `images/screenshot.png`:
 
 برای نمایش نسخه آنلاین، ابتدا GitHub Pages را از تنظیمات مخزن فعال کنید.
 
-**پیش‌نمایش آنلاین:** [مشاهده پروژه](https://hadipashaw.github.io/soyder-lily/)
-
+**پیش‌نمایش آنلاین:** [مشاهده پروژه](https://hadipashaw.github.io/spyder-lily/)
 ## تصاویر پروژه
 
 برای تصویر اصلی پیش‌نمایش، فایل زیر را اضافه کنید:
